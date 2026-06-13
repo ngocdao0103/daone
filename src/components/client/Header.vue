@@ -43,7 +43,7 @@ function logout() {
   <nav class="navbar navbar-expand-lg navbar-light bg-light shadow-sm header-navbar">
     <div class="container-fluid px-3 px-lg-4">
       <RouterLink to="/" class="navbar-brand fs-4 fw-bold text-success">
-        Milkteacoffee
+        LE NGOC DAO
       </RouterLink>
 
       <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent">
