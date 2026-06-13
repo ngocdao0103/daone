@@ -10,7 +10,7 @@ import { categories, featuredProducts, formatCurrency } from '../../data/catalog
 
       <div class="row align-items-center py-5 g-4">
         <div class="col-lg-6 text-start">
-          <p class="text-success fw-semibold mb-2">Milkteacoffee</p>
+          <p class="text-success fw-semibold mb-2">LENGOCDAO</p>
           <h1 class="fw-bold mb-3">Giao diện thương mại điện tử cho đồ uống yêu thích</h1>
           <p class="text-muted lead mb-4">
             Khám phá danh mục, chọn sản phẩm phù hợp và theo dõi giỏ hàng ngay trên trang demo.
